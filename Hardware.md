@@ -1,6 +1,8 @@
 * Case feeder: [https://www.thingiverse.com/thing:3607034](https://www.thingiverse.com/thing:3607034)
 * Pusher servo: Hitec HS-81
 * Handle servo: DS3218MG 270 degrees
+* M8 threaded rod for the main assembly
+* 30mm aluminum pipe
 
 Pusher:
 * M2 clevis: [https://www.amazon.com/Accessories-Clevis-Coupler-Connecting-Aircraft/dp/B089ZCPTM1/](https://www.amazon.com/Accessories-Clevis-Coupler-Connecting-Aircraft/dp/B089ZCPTM1/)
@@ -8,5 +10,3 @@ Pusher:
 * M2 threaded rod: [https://www.amazon.com/Awclub-Threaded-Stainless-Threads-Hangers/dp/B08952HPYL/](https://www.amazon.com/Awclub-Threaded-Stainless-Threads-Hangers/dp/B08952HPYL/)
 
 
-* M8 threaded rod for the main assembly
-* 30mm aluminum pipe
