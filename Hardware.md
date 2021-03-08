@@ -3,6 +3,7 @@
 * Handle servo: DS3218MG 270 degrees
 * M8 threaded rod for the main assembly
 * 30mm aluminum pipe
+* 50mm LED halo [https://www.ebay.com/itm/4Pcs-50mm-1210-15SMD-3528-Led-Headlight-LED-Halo-Ring-Angel-Eyes-Warning-Lights/261984376800](https://www.ebay.com/itm/4Pcs-50mm-1210-15SMD-3528-Led-Headlight-LED-Halo-Ring-Angel-Eyes-Warning-Lights/261984376800)
 
 Pusher:
 * M2 clevis: [https://www.amazon.com/Accessories-Clevis-Coupler-Connecting-Aircraft/dp/B089ZCPTM1/](https://www.amazon.com/Accessories-Clevis-Coupler-Connecting-Aircraft/dp/B089ZCPTM1/)
