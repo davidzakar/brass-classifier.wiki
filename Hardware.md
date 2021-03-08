@@ -8,5 +8,6 @@ Pusher:
 * M2 clevis: [https://www.amazon.com/Accessories-Clevis-Coupler-Connecting-Aircraft/dp/B089ZCPTM1/](https://www.amazon.com/Accessories-Clevis-Coupler-Connecting-Aircraft/dp/B089ZCPTM1/)
 * M2 ball joint: [https://www.amazon.com/Accessories-Pieces-Holder-Joint-Airplane/dp/B07TJ17J31/](https://www.amazon.com/Accessories-Pieces-Holder-Joint-Airplane/dp/B07TJ17J31/)
 * M2 threaded rod: [https://www.amazon.com/Awclub-Threaded-Stainless-Threads-Hangers/dp/B08952HPYL/](https://www.amazon.com/Awclub-Threaded-Stainless-Threads-Hangers/dp/B08952HPYL/)
+* could these be used? [https://www.amazon.com/uxcell-Connector-Stainless-Airplane-Helicopter/dp/B07MQ5LDRM/]
 
 
