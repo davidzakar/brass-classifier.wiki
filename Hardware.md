@@ -1,5 +1,5 @@
 * Case feeder: [https://www.thingiverse.com/thing:3607034](https://www.thingiverse.com/thing:3607034)
-* Pusher servo: Hitec HS-81
+* Pusher servo: Hitec HS-82MG (or HS-81. HS-82MG has metal gears that last longer)
 * Handle servo: DS3218MG 270 degrees
 * M8 threaded rod for the main assembly
 * 30mm aluminum pipe
